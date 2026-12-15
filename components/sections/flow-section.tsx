@@ -4,6 +4,7 @@ import { FadeIn } from "@/components/ui/fade-in";
 import { SectionTitle } from "@/components/ui/section-title";
 import { content, tx } from "@/lib/content";
 import { MOTION } from "@/lib/motion";
+import { asset } from "@/lib/utils";
 
 /*
   ご来店の流れ（YOSAコースの場合）
@@ -29,7 +30,7 @@ export function FlowSection() {
               className="grid grid-cols-[120px_1fr] items-start gap-x-[20px] gap-y-[20px] md:grid-cols-[200px_1fr] md:gap-x-[32px] lg:grid-cols-1"
             >
               <Image
-                src={step.image.src}
+                src={asset(step.image.src)}
                 alt={step.image.alt}
                 width={600}
                 height={760}

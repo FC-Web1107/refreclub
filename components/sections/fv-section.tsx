@@ -5,6 +5,7 @@ import { FadeIn } from "@/components/ui/fade-in";
 import { ReserveButtons } from "@/components/ui/reserve-buttons";
 import { content, tx } from "@/lib/content";
 import { MOTION } from "@/lib/motion";
+import { asset } from "@/lib/utils";
 
 /*
   ファーストビュー（参考サイト Proud の FV ＋ NEWS カードの型）
@@ -70,7 +71,7 @@ export function FvSection() {
         {/* メインビジュアル（SP は右に断ち落とす） */}
         <figure className="-mr-[20px] ml-[48px] mt-[32px] grid md:col-span-6 md:col-start-7 md:row-start-1 md:m-0">
           <Image
-            src={fv.image.src}
+            src={asset(fv.image.src)}
             alt={fv.image.alt}
             width={1160}
             height={1519}

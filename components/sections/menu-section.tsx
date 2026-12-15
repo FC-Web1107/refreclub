@@ -5,6 +5,7 @@ import { ReserveButtons } from "@/components/ui/reserve-buttons";
 import { SectionTitle } from "@/components/ui/section-title";
 import { content, tx } from "@/lib/content";
 import { cn } from "@/lib/utils";
+import { asset } from "@/lib/utils";
 
 /*
   メニュー・料金（参考サイト Proud の MENU の型：白い面に説明、写真を組み合わせる）
@@ -34,7 +35,7 @@ export function MenuSection() {
             >
               <div className={cn("lg:col-span-5", i % 2 === 1 && "lg:order-2")}>
                 <Image
-                  src={group.image.src}
+                  src={asset(group.image.src)}
                   alt={group.image.alt}
                   width={1000}
                   height={760}

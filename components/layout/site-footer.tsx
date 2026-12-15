@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { PiInstagramLogo } from "react-icons/pi";
 import { content, tx } from "@/lib/content";
+import { asset } from "@/lib/utils";
 
 /*
   フッター（参考サイト Proud の型：生成りより濃い地色、縦書きのナビ、ロゴ）
@@ -36,7 +37,7 @@ export function SiteFooter() {
         <div className="mt-[40px] flex flex-col gap-[24px] border-t border-ink/20 pt-[32px] md:mt-[56px] md:flex-row md:items-end md:justify-between">
           <div>
             <Image
-              src="/common/logo.webp"
+              src={asset("/common/logo.webp")}
               alt={tx(store.name)}
               width={734}
               height={226}

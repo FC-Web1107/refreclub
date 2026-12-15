@@ -3,6 +3,7 @@ import { ArrowLink } from "@/components/ui/arrow-link";
 import { HoursTable } from "@/components/ui/hours-table";
 import { SectionTitle } from "@/components/ui/section-title";
 import { content, tx } from "@/lib/content";
+import { asset } from "@/lib/utils";
 
 /*
   アクセス・営業時間（参考サイト Proud の ACCESS の型：店舗情報と地図）
@@ -59,7 +60,7 @@ export function AccessSection() {
 
           <div className="lg:col-span-7">
             <iframe
-              src={mapEmbedUrl}
+              src={asset(mapEmbedUrl)}
               title={`${tx(store.name)}の地図`}
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"

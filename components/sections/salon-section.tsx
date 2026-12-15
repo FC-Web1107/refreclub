@@ -3,6 +3,7 @@ import { FadeIn } from "@/components/ui/fade-in";
 import { SectionTitle } from "@/components/ui/section-title";
 import { content, tx } from "@/lib/content";
 import { MOTION } from "@/lib/motion";
+import { asset } from "@/lib/utils";
 
 /*
   サロンのこと（参考サイト Proud の SALON の型：白い面に文章、その下に横長の写真）
@@ -44,7 +45,7 @@ export function SalonSection() {
         {/* 白い面の下端に重ねる写真（右へ断ち落とす） */}
         <div className="-mr-[20px] -mt-[64px] ml-[24px] md:-mr-[40px] md:-mt-[120px] md:ml-[120px] xl:-mr-[60px] xl:ml-[240px]">
           <Image
-            src={salon.image.src}
+            src={asset(salon.image.src)}
             alt={salon.image.alt}
             width={1280}
             height={720}

@@ -3,6 +3,7 @@ import { ArrowLink } from "@/components/ui/arrow-link";
 import { FadeIn } from "@/components/ui/fade-in";
 import { content, tx } from "@/lib/content";
 import { MOTION } from "@/lib/motion";
+import { asset } from "@/lib/utils";
 
 /*
   コンセプト（参考サイト Proud の CONCEPT の型）
@@ -20,7 +21,7 @@ export function ConceptSection() {
           {/* 左の縦長の写真（白い面の左端から断ち落とす） */}
           <div className="col-start-1 row-start-1 md:col-span-3 md:row-span-2">
             <Image
-              src={concept.image1.src}
+              src={asset(concept.image1.src)}
               alt={concept.image1.alt}
               width={720}
               height={1280}
@@ -80,7 +81,7 @@ export function ConceptSection() {
           {/* 右の写真（ご夫婦）。白い面から右下にはみ出す */}
           <div className="col-span-2 ml-auto w-[72%] pb-[48px] pr-[24px] md:col-span-3 md:col-start-10 md:row-start-2 md:w-full md:self-end md:pb-0 md:pr-0">
             <Image
-              src={concept.image2.src}
+              src={asset(concept.image2.src)}
               alt={concept.image2.alt}
               width={720}
               height={940}

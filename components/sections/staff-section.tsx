@@ -3,6 +3,7 @@ import { FadeIn } from "@/components/ui/fade-in";
 import { SectionTitle } from "@/components/ui/section-title";
 import { content, tx } from "@/lib/content";
 import { MOTION } from "@/lib/motion";
+import { asset } from "@/lib/utils";
 
 /*
   スタッフ紹介
@@ -26,7 +27,7 @@ export function StaffSection() {
               className="grid grid-cols-[132px_1fr] gap-x-[20px] bg-white p-[20px] md:grid-cols-1 md:gap-x-[32px] md:p-[32px] lg:grid-cols-[200px_1fr] xl:p-[40px]"
             >
               <Image
-                src={person.image.src}
+                src={asset(person.image.src)}
                 alt={person.image.alt}
                 width={600}
                 height={800}
